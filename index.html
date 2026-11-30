@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Student Workspace</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">T</div>
+            <span>TaskFlow<span class="brand-dot">.</span></span>
+        </div>
+
+        <p class="side-label">WORKSPACE</p>
+
+        <nav class="sidebar-nav">
+            <a href="#dashboard" class="nav-link selected">
+                <span>▦</span> Dashboard
+            </a>
+            <a href="#tasks-section" class="nav-link">
+                <span>☑</span> My Tasks
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="tip-card">
+                <div class="tip-icon">✦</div>
+                <h3>Stay focused!</h3>
+                <p>Small steps every day lead to big achievements.</p>
+            </div>
+
+            <div class="profile">
+                <div class="avatar">S</div>
+                <div>
+                    <strong>Student Workspace</strong>
+                    <small>Personal account</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content" id="dashboard">
+
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">YOUR PERSONAL WORKSPACE</p>
+                <h1>My Dashboard</h1>
+            </div>
+            <div class="today-badge">
+                <span>◷</span>
+                <span id="today-date">Today</span>
+            </div>
+        </header>
+
+        <section class="welcome-section">
+            <div>
+                <p class="welcome-small">WELCOME TO TASKFLOW</p>
+                <h2>Make today count. <span>✦</span></h2>
+                <p>Plan your work, track your progress and achieve your goals.</p>
+            </div>
+            <div class="welcome-art">✧</div>
+        </section>
+
+        <!-- STATISTICS -->
+        <section class="stats-grid">
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span>Total Tasks</span>
+                    <span class="stat-icon purple">▤</span>
+                </div>
+                <h2 id="total-count">0</h2>
+                <p>Tasks in your workspace</p>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span>Completed</span>
+                    <span class="stat-icon green">✓</span>
+                </div>
+                <h2 id="completed-count">0</h2>
+                <p>Successfully finished</p>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span>Pending</span>
+                    <span class="stat-icon orange">◷</span>
+                </div>
+                <h2 id="pending-count">0</h2>
+                <p>Tasks left to complete</p>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span>Progress</span>
+                    <span class="stat-icon blue">↗</span>
+                </div>
+                <h2 id="progress-number">0%</h2>
+                <div class="mini-progress">
+                    <div id="progress-bar"></div>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- TASK SECTION -->
+        <section class="tasks-section" id="tasks-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">STAY ORGANIZED</p>
+                    <h2>Manage Your Tasks</h2>
+                </div>
+                <span class="live-label">● LIVE WORKSPACE</span>
+            </div>
+
+            <!-- ADD TASK FORM -->
+            <form id="task-form" class="task-form">
+                <div class="input-wrapper">
+                    <span>＋</span>
+                    <input
+                        type="text"
+                        id="task-input"
+                        placeholder="What do you need to accomplish?"
+                        maxlength="120"
+                        required
+                    >
+                </div>
+                <button type="submit" class="add-button">
+                    + Add Task
+                </button>
+            </form>
+
+            <!-- FILTERS -->
+            <div class="task-toolbar">
+                <div class="filter-group">
+                    <button class="filter active" data-filter="all">
+                        All Tasks
+                    </button>
+                    <button class="filter" data-filter="active">
+                        Active
+                    </button>
+                    <button class="filter" data-filter="completed">
+                        Completed
+                    </button>
+                </div>
+
+                <button id="clear-completed" class="clear-button">
+                    Clear Completed
+                </button>
+            </div>
+
+            <!-- TASK LIST -->
+            <ul id="task-list" class="task-list"></ul>
+
+            <div class="bottom-note">
+                <span>✦</span>
+                Your tasks are automatically saved on this device.
+            </div>
+
+        </section>
+
+        <footer>
+            <p>© <span class="current-year"></span> TaskFlow. Built for better productivity.</p>
+        </footer>
+
+    </main>
+</div>
+
+</body>
+</html>
